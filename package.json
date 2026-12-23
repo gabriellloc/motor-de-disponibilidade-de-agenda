@@ -1,0 +1,32 @@
+{
+  "name": "motor-de-disponibilidade-de-agenda",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "worker": "bun src/worker.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "bun src/db/migrate.ts",
+    "db:seed": "bun src/db/seed.ts",
+    "test": "bun test",
+    "test:unit": "bun test test/unit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/swagger-ui": "^0.6.4",
+    "@hono/zod-openapi": "^1.6.5",
+    "bullmq": "^6.9.1",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^5.0.5",
+    "ioredis": "^6.2.0",
+    "postgres": "^4.3.0",
+    "temporal-polyfill": "^1.0.9",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "drizzle-kit": "^0.31.11",
+    "typescript": "^7.1.2"
+  }
+}
